@@ -1,0 +1,12 @@
+name: BrokenPlugin
+version: 1.0
+main: cz.rozbitiokno.WelcomePlugin
+api-version: 1.20
+
+commands:
+  gmc:
+  gmsp:
+  gma:
+  gms:
+  sethome:
+  home:
